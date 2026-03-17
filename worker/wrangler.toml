@@ -1,0 +1,11 @@
+name = "spoyo-worker"
+main = "src/index.ts"
+compatibility_date = "2024-03-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Environment variables like SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET will be configured here or in .dev.vars
+
+# [[kv_namespaces]]
+# binding = "SPOYO_CACHE"
+# id = "..."

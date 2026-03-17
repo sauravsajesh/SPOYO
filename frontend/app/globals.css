@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-spotify-green: #1DB954;
+  --color-emerald-950: #022c22;
+  --color-brand-red: #E11D48;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  overflow-x: hidden;
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-move 10s ease infinite;
+}
+
+@keyframes gradient-move {
+  0% { transform: translateY(0) scale(1.1); }
+  50% { transform: translateY(-5%) scale(1.15); }
+  100% { transform: translateY(0) scale(1.1); }
+}
+
+input:focus, button:focus {
+  outline: none;
+}
